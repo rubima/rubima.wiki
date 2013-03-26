@@ -95,6 +95,7 @@ $ mv data/attach data/cache/attach
 ```
 theme = "rubima"
 theme_url = "theme/rubima/rubima.css"
+"sp.selected" => "logo.rb\nattach_rb.rb\n...(省略)
 ```
 
  * 最後に hiki をリスタートします。```/etc/init.d/app restart``` これで rubima-rubima.sqale.jp でるびまが見えるはずです。お疲れ様でした。
