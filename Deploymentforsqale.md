@@ -65,4 +65,31 @@ $ git push sqale deploy:master
  $ git clone git://github.com/rubima/hiki-plugin.git plugin
 ```
 
- * hikiconf.rb の内容を書き換えます。内容は sqale にログインするなりして確認してください。
+ * hikiconf.rb の内容を書き換えます。主な内容は以下の通りです。
+
+```
+@data_path = '/home/sqale/data'
+@smtp_server = 'jp.rubyist.net'
+@options['attach.cgi_name'] = 'attach'
+@database_type = 'rdb'
+@database_url = 'sqale のダッシュボードに表示されている database の接続文字を mysql から mysql2 に変更した値'
+@database_wiki = '.rubima'
+```
+
+ * s3 からバックアップしてある hiki のデータを持って来ます。
+
+```
+$ wget https://s3.amazonaws.com/hsbt/rubima-hikidata-20130320.sql.gz
+$ gunzip rubima-hikidata-20130320.sql.gz
+$ mysql [sqale のダッシュボードに書いてある接続情報] < rubima-hikidata-20130320.sql
+$ wget https://s3.amazonaws.com/hsbt/rubima-hikidata-cache-20130322.tgz
+$ tar xf rubima-hikidata-cache-20130322.tgz
+$ mv hikidata data
+```
+
+ * data/hiki.conf の以下のように書き換えます。
+
+```
+theme = "rubima"
+theme_url = "theme/rubima/rubima.css"
+```
