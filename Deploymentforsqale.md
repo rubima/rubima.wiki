@@ -34,7 +34,7 @@ app: bundle exec thin --socket /var/run/app/app.sock -R hiki.ru start
 ```
 
  * ```mkdir public; git mv theme public/theme``` する
- * 以下の内容を postinstall というファイルでルート(Gemfile があるうフォルダ)に保存する
+ * 以下の内容を postinstall というファイルでルート(Gemfile があるフォルダ)に保存する
 ```
 #!/bin/sh
 
