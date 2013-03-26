@@ -70,6 +70,7 @@ $ git push sqale deploy:master
 ```
 @data_path = '/home/sqale/data'
 @smtp_server = 'jp.rubyist.net'
+@options['sp.path'] = ['/home/sqale/current/misc/plugin', '/home/sqale/etc/plugin']
 @options['attach.cgi_name'] = 'attach'
 @database_type = 'rdb'
 @database_url = 'sqale のダッシュボードに表示されている database の接続文字を mysql から mysql2 に変更した値'
@@ -93,3 +94,5 @@ $ mv hikidata data
 theme = "rubima"
 theme_url = "theme/rubima/rubima.css"
 ```
+
+ * 最後に hiki をリスタートします。```/etc/init.d/app restart``` これで rubima-rubima.sqale.jp でるびまが見えるはずです。お疲れ様でした。
