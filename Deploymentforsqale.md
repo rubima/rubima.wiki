@@ -17,4 +17,25 @@ Host sqale-rubima
  * Mac とかで .ssh/id_rsa の接続が残っている場合があるので ```unset SSH_AUTH_SOCK``` を実行する
  * ```ssh sqale-rubima``` でログインできることを確認しておしまい
 
-# 
+# sqale に hiki をデプロイする
+
+ * hiki を sqale 用にカスタマイズする
+
+```
+$ git clone git://github.com/hiki/hiki.git
+$ cd hiki
+$ git checkout -b deploy
+```
+
+ * Procfile を開いて ```web: bundle exec thin start -p $PORT -R hiki.ru``` の web を app に変更
+ * ```mkdir public; git mv theme public/theme``` してコミットする
+ * remote に sqale を追加してデプロイする
+
+```
+$ git remote add sqale ssh://sqale@sqale-rubima:2222/rubima/rubima.git
+$ git push sqale deploy:master
+```
+
+# sqale にログインして hiki の設定を行う
+
+手元のブランチに全部入れてしまってもいいけど、git で変更するのは最小にしてできるだけ sqale 上でデータを用意するようにする。
