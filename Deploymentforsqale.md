@@ -21,7 +21,7 @@ Host sqale-rubima
 
  * hiki を sqale 用にカスタマイズする
 
-```
+```sh
 $ git clone git://github.com/hiki/hiki.git
 $ cd hiki
 $ git checkout -b deploy
@@ -45,7 +45,7 @@ ln -s /home/sqale/etc/rubima /home/sqale/current/public/theme/rubima
  * コミットする
  * remote に sqale を追加してデプロイする
 
-```
+```sh
 $ git remote add sqale ssh://sqale-rubima/rubima/rubima.git
 $ git push sqale deploy:master
 ```
@@ -57,7 +57,7 @@ $ git push sqale deploy:master
  * ```ssh sqale-rubima``` で sqale にログイン
  * 必要なディレクトリを作る
 
-```
+```sh
  $ mkdir etc
  $ cd etc
  $ cp ~/current/hikiconf.rb.sample hikiconf.rb
@@ -79,7 +79,7 @@ $ git push sqale deploy:master
 
  * s3 からバックアップしてある hiki のデータを持って来ます。
 
-```
+```sh
 $ wget https://s3.amazonaws.com/hsbt/rubima-hikidata-20130320.sql.gz
 $ gunzip rubima-hikidata-20130320.sql.gz
 $ mysql [sqale のダッシュボードに書いてある接続情報] < rubima-hikidata-20130320.sql
