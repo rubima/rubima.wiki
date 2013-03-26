@@ -86,6 +86,8 @@ $ mysql [sqale のダッシュボードに書いてある接続情報] < rubima-
 $ wget https://s3.amazonaws.com/hsbt/rubima-hikidata-cache-20130322.tgz
 $ tar xf rubima-hikidata-cache-20130322.tgz
 $ mv hikidata data
+$ mkdir -p data/cache
+$ mv data/attach data/cache/attach
 ```
 
  * data/hiki.conf の以下のように書き換えます。
