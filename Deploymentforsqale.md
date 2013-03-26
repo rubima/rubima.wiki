@@ -29,7 +29,7 @@ $ git checkout -b deploy
 
  * Procfile を以下の内容に書き換える
 
-```
+```yaml
 app: bundle exec thin --socket /var/run/app/app.sock -R hiki.ru start
 ```
 
@@ -67,7 +67,7 @@ $ git push sqale deploy:master
 
  * hikiconf.rb の内容を書き換えます。主な内容は以下の通りです。
 
-```
+```ruby
 @data_path = '/home/sqale/data'
 @smtp_server = 'jp.rubyist.net'
 @options['sp.path'] = ['/home/sqale/current/misc/plugin', '/home/sqale/etc/plugin']
@@ -92,7 +92,7 @@ $ mv data/attach data/cache/attach
 
  * data/hiki.conf の以下のように書き換えます。
 
-```
+```ruby
 theme = "rubima"
 theme_url = "theme/rubima/rubima.css"
 "sp.selected" => "logo.rb\nattach_rb.rb\n...(省略)
