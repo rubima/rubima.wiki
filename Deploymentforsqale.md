@@ -46,7 +46,7 @@ ln -s /home/sqale/etc/rubima /home/sqale/current/public/theme/rubima
  * remote に sqale を追加してデプロイする
 
 ```
-$ git remote add sqale ssh://sqale@sqale-rubima:2222/rubima/rubima.git
+$ git remote add sqale ssh://sqale-rubima/rubima/rubima.git
 $ git push sqale deploy:master
 ```
 
