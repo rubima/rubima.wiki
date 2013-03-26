@@ -28,7 +28,16 @@ $ git checkout -b deploy
 ```
 
  * Procfile を開いて ```web: bundle exec thin start -p $PORT -R hiki.ru``` の web を app に変更
- * ```mkdir public; git mv theme public/theme``` してコミットする
+ * ```mkdir public; git mv theme public/theme``` する
+ * 以下の内容を postinstall というファイルでルート(Gemfile があるうフォルダ)に保存する
+```
+#!/bin/sh
+
+set -e
+ln -s /home/sqale/etc/hikiconf.rb /home/sqale/current/hikiconf.rb
+ln -s /home/sqale/etc/rubima /home/sqale/current/public/theme/rubima
+```
+ * コミットする
  * remote に sqale を追加してデプロイする
 
 ```
@@ -39,3 +48,7 @@ $ git push sqale deploy:master
 # sqale にログインして hiki の設定を行う
 
 手元のブランチに全部入れてしまってもいいけど、git で変更するのは最小にしてできるだけ sqale 上でデータを用意するようにする。
+
+ * ```ssh sqale-rubima``` で sqale にログイン
+ * 必要なディレクトリ 
+mkdir etc
