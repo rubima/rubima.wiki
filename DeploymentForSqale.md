@@ -65,11 +65,12 @@ $ git push sqale deploy:master
  $ git clone git://github.com/rubima/hiki-plugin.git plugin
 ```
 
- * hikiconf.rb の内容を書き換えます。主な内容は以下の通りです。
+ * `etc/hikiconf.rb` の内容を書き換えます。主な内容は以下の通りです。
 
 ```ruby
 @data_path = '/home/sqale/data'
-@smtp_server = 'jp.rubyist.net'
+@smtp_server = 'quickml.atdot.net'
+@mail_from = 'wiki@fdiary.net'
 @options['sp.path'] = ['/home/sqale/current/misc/plugin', '/home/sqale/etc/plugin']
 @options['attach.cgi_name'] = 'attach'
 @database_type = 'rdb'
