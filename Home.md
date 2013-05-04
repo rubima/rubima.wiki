@@ -2,6 +2,7 @@ Welcome to the rubima wiki!
 
  * 編集者向け
    * [るびま編集の始め方](HowToEditRubyistMagazine)
+   * [[RegionalRubyKaigiReportProxy]]
  * システム管理者向け
    * [るびま独自のプラグイン更新方法](UpgradeHikiPlugin)
    * [hiki 本体のバージョンアップ手順](UpgradeHiki)
