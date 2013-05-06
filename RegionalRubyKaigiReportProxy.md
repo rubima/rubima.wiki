@@ -19,3 +19,5 @@
   * 担当編集は、通常の編集作業として内容や構成のチェックと提案や校正作業をする
 * 担当が見つからないケースが多いので、コンタクトした手前もありそのまま担当して校正などもする
   * けっこう記事の本数が重なってきついことが多い (一方、るびま的には助かってる) ので、なんとかしたい
+
+* 地域 Ruby 会議側へお願いしている手順や内容などは、[日本 Ruby の会の wiki](/ruby-no-kai/official/wiki/Regionalrubykaigi) やそこから参照されている[るびまレポートの書き方](/ruby-no-kai/official/wiki/RegionalrubykaigiRubimaReport)を参照してください。
