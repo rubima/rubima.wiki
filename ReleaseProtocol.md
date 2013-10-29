@@ -15,7 +15,7 @@
     - リリース役の作業が重たくなるのでこの手順は現行 wiki 上で誰でも作業できるように方法を変えたい。。(が、今のところとくに手段なし)
 - リリース時刻にリリース作業をする (各記事のauthを外し、各号目次、分野別目次、SideMenuおよび表紙を更新する)
 - 「ログアウトした状態ですべての記事が正常に見られること」を確認する (周知前の最終確認)
-- リリースの周知をする
+- リリースを周知する
     - 日本Rubyの会 ML と ruby-list に告知する
     - [日本 Ruby の会 wiki](https://github.com/ruby-no-kai/official/wiki) を更新する
     - www.ruby-lang.org に掲載するために、https://github.com/ruby/www.ruby-lang.org へ pull request をする
