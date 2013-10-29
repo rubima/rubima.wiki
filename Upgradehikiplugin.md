@@ -4,6 +4,8 @@
 
 ## 更新したプラグインをデプロイする
 
+事前に [[sqale にアクセスする準備|AccessToSqale]] をします。
+
 ```shell
 $ ssh sqale-rubima
 $ cd /home/sqale/etc/plugin 
