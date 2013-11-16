@@ -22,4 +22,4 @@
 * 記事締切からリリース日までの間に、残作業がつぶれていくように ML や issue 上で編集者へうながします
 * リリースできる「るびま」ができあがっていると判断したら、リリース ok の決定をします
 * リリース作業をします
-    * ReleaseProtocol を参照
+    * [ReleaseProtocol](ReleaseProtocol)
