@@ -7,6 +7,7 @@ Welcome to the rubima wiki!
 * [[るびま編集の始め方|HowToEditRubyistMagazine]]
 * [[地域 Ruby 会議窓口係|RegionalRubyKaigiReportProxy]]
 * [[るびま編集用アカウントの作成|HowToCreateRubyistMagazineWikiAccount]]
+* [[未公開ページを作る方法|未公開ページを作る方法]]
 
 ## システム管理者向け
 
