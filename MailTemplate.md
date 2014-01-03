@@ -55,6 +55,7 @@
     IRC （推奨）：
     　るびまの議論は #rubima @ IRCNet でも行われています。
     
+    その他、詳細情報についてはHome ( https://github.com/rubima/rubima/wiki )を参照下さい。
     それではよろしくお願いします。
 
 ## 原稿依頼テンプレート（日本語）
