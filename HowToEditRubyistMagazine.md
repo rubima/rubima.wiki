@@ -17,7 +17,7 @@ admin でログインして、管理 -> ユーザ編集から自分用のアカ�
 
 編集します。
 
-* 具体的な編集内容については、[HowToMakeWikiPagePrivate](https://github.com/rubima/rubima/wiki/HowToMakeWikiPagePrivate)　を参照してください。
+* 具体的な作業内容については、[[未公開ページの作成方法|HowToMakeWikiPagePrivate]]を参照してください。
 * 編集指針については[[編集指針ページ|EditPolicy]]を参照してください。
 * Hikiフォーマットについては[Hikiフォーマット詳細|HikiFormat]を参照してください。
 
