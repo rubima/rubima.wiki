@@ -6,7 +6,10 @@ Welcome to the rubima wiki!
 
 * [[るびま編集の始め方|HowToEditRubyistMagazine]]
 * [[地域 Ruby 会議窓口係|RegionalRubyKaigiReportProxy]]
+* [[プレゼント関連処理フロー|PresentRecruitmentProcess]]
+* [[Hiki文法|HikiFormat]]
 * [[るびま編集用アカウントの作成|HowToCreateRubyistMagazineWikiAccount]]
+* [[メールテンプレート|MailTemplate]]
 * [[未公開ページを作る方法|HowToMakeWikiPagePrivate]]
 
 ## システム管理者向け
