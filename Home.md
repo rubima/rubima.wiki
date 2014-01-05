@@ -9,6 +9,7 @@ Welcome to the rubima wiki!
 * [[プレゼント関連処理フロー|PresentRecruitmentProcess]]
 * [[編集指針|EditPolicy]]
 * [[Hiki文法|HikiFormat]]
+* [[編集用ツール|EditTools]]
 * [[るびま編集用アカウントの作成|HowToCreateRubyistMagazineWikiAccount]]
 * [[メールテンプレート|MailTemplate]]
 * [[未公開ページを作る方法|HowToMakeWikiPagePrivate]]
