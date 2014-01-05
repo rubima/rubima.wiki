@@ -2,13 +2,13 @@
 
 ## 注意
 
-「各号表紙から目次を作るスクリプト」内の`id`と`pass`や「ファイルをアップロードするスクリプト」内の`ID`と`PASSWORD`の値は適切なものに置換してください。
+[各号表紙から目次を作るスクリプト](#create_toc)内の`id`と`pass`や[ファイルをアップロードするスクリプト](#file_upload)内の`ID`と`PASSWORD`の値は適切なものに置換してください。
 
 ## 編集指針チェック
 
 るびまのGitHubリポジトリにある[tools/rubima-lint.rb](https://github.com/rubima/rubima/blob/master/tools/rubima-lint.rb)を使用してください。
 
-## 各号表紙から目次を作るスクリプト
+## <a name="create_toc">各号表紙から目次を作るスクリプト
 ```ruby
 require 'open-uri'
 require 'base64'
@@ -40,7 +40,7 @@ data.each{|line|
 }
 ```
 
-## ファイルをアップロードするスクリプト
+## <a name="file_upload">ファイルをアップロードするスクリプト
 
 ```ruby
 #
