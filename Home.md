@@ -8,6 +8,7 @@ Welcome to the rubima wiki!
 * [[地域 Ruby 会議窓口係|RegionalRubyKaigiReportProxy]]
 * [[プレゼント関連処理フロー|PresentRecruitmentProcess]]
 * [[編集指針|EditPolicy]]
+* [[記事 issue テンプレ|ProceduresForEditors]]
 * [[Hiki文法|HikiFormat]]
 * [[編集用ツール|EditTools]]
 * [[るびま編集用アカウントの作成|HowToCreateRubyistMagazineWikiAccount]]
