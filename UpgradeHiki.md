@@ -7,7 +7,7 @@ sqale.jp にデプロイ済み hiki を更新する方法です。
  * hiki/hiki から sqale にデプロイするためのブランチを作成する
 
 ```sh
-$ git clone git://github.com/hiki/hiki.git
+$ git clone git://github.com/rubima/hiki.git
 $ cd hiki
 $ git remote add sqale ssh://sqale-rubima/rubima/rubima.git
 $ git fetch sqale
