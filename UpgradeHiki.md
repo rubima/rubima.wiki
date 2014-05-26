@@ -10,7 +10,6 @@ sqale.jp にデプロイ済み hiki を更新する方法です。
 $ git clone git://github.com/hiki/hiki.git
 $ cd hiki
 $ git remote add sqale ssh://sqale-rubima/rubima/rubima.git
-$ unset SSH_AUTH_SOCK
 $ git fetch sqale
 $ git branch deploy sqale/master
 ```
