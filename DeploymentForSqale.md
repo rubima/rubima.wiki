@@ -7,7 +7,7 @@ sqale.jp に hiki を用いてるびまのサイトを構築する手順です�
  * hiki を sqale 用にカスタマイズする
 
 ```sh
-$ git clone git://github.com/hiki/hiki.git
+$ git clone git://github.com/rubima/hiki.git
 $ cd hiki
 $ git checkout -b deploy
 ```
