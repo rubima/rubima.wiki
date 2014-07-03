@@ -19,4 +19,5 @@
     - 日本Rubyの会 ML と ruby-list に告知する
     - [日本 Ruby の会 wiki](https://github.com/ruby-no-kai/official/wiki) を更新する
     - www.ruby-lang.org に掲載するために、https://github.com/ruby/www.ruby-lang.org へ pull request をする
+        - `@ruby/www-ruby-lang-org-i18n-ja` へメンションすると対応早いよと言ってもらった  https://github.com/ruby/www.ruby-lang.org/pull/786#issuecomment-47666271
 - 各記事の担当者に担当記事の著者へのお礼をするよう促す
