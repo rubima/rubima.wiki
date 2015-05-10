@@ -1,7 +1,7 @@
 # るびまアクセスランキングページの作成方法
 1. るびまのGoogle Analyticsにアクセスできるようにしてもらう
 
-  るびまのGoogle Anaylyticsにアクセスできない場合は、新しくIssueを立てるか、 #152 をreopenして、アクセスできるようにしてもらう。
+  るびまのGoogle Anaylyticsにアクセスできない場合は、新しくIssueを立てるか、 [Issue #152](https://github.com/rubima/rubima/issues/152) をreopenして、アクセスできるようにしてもらう。
 
 2. Google Analytics にログインする
 
