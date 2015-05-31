@@ -1,9 +1,10 @@
 Welcome to the rubima wiki!
 
-不足している情報があれば issues か IRC か ML で質問してください。
+不足している情報があれば issues か Idobata で質問してください。
 
 ## 編集者向け
 
+* [[まずは何をすると良いですか？|HowToStartEditorsLife]]
 * [[るびま編集の始め方|HowToEditRubyistMagazine]]
 * [[地域 Ruby 会議窓口係|RegionalRubyKaigiReportProxy]]
 * [[プレゼント関連処理フロー|PresentRecruitmentProcess]]
