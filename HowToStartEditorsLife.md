@@ -5,10 +5,10 @@
 
 ## コミュニケーション手段を知ろう
 
-* Idobata (紹介ページ: hokkai さん書いてください）
-* [Github issues] (https://github.com/rubima/rubima/issues)
+* リアルタイムコミュニケーションは Idobata (紹介ページ: hokkai さん書いてください） でやっています。
+* タスク管理は [Github issues] (https://github.com/rubima/rubima/issues) で行なっています。気軽に Issue を作って下さい。
 
-* [HowToEditRubyistMagazine] を呼んで、Hiki のアカウントを作り、編集できるようにしましょう。
+* [[HowToEditRubyistMagazine]] を呼んで、Hiki のアカウントを作り、編集できるようにしましょう。
 
 ## 自己紹介をしよう
 
