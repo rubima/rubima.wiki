@@ -24,3 +24,7 @@ Welcome to the rubima wiki!
 * [[hiki 本体のバージョンアップ手順|UpgradeHiki]]
 * [[るびまテーマの更新方法|UpgradeHikiTheme]]
 * [[sqale へのるびま構築手順|DeploymentForSqale]]
+
+## 編集会議の議事メモ
+
+* [[50号リリース後編集会議|EditorialMeeting50]]
