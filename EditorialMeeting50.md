@@ -16,7 +16,7 @@
 
 ## 50号のプレゼント締め切りもそろそろだよね
 
-- 新しいIssueを立ててフォローしましょう（https://github.com/rubima/rubima/issues/341）
+- 新しいIssueを立ててフォローしましょう（https://github.com/rubima/rubima/issues/341 ）
 
 ## 50号振り返り
 
@@ -38,25 +38,25 @@
 - 未掲載の記事の棚卸しをしたい
   - インタビュー、どうします？
     - 卜部さんフォロー。https://github.com/rubima/rubima/issues/322
-  - statesmanの記事（https://github.com/rubima/rubima/issues/332）
-  - Bundlerの記事（https://github.com/rubima/rubima/issues/319)
+  - statesmanの記事（https://github.com/rubima/rubima/issues/332 ）
+  - Bundlerの記事（https://github.com/rubima/rubima/issues/319 )
     - 郡司さんがフォロー
-  - 松江06（https://github.com/rubima/rubima/issues/318）
+  - 松江06（https://github.com/rubima/rubima/issues/318 ）
     - みよひでがフォロー
-  - Go言語（https://github.com/rubima/rubima/issues/311）
-  - Tokyu08（https://github.com/rubima/rubima/issues/300）
+  - Go言語（https://github.com/rubima/rubima/issues/311 ）
+  - Tokyu08（https://github.com/rubima/rubima/issues/300 ）
     - hokkaiさんがフォロー
-  - DeccanRubyConf（https://github.com/rubima/rubima/issues/296）
+  - DeccanRubyConf（https://github.com/rubima/rubima/issues/296 ）
     - 落とします。
-  - RubyKaigi2014（https://github.com/rubima/rubima/issues/294）
+  - RubyKaigi2014（https://github.com/rubima/rubima/issues/294 ）
     - 落とします。
-  - hsbtさんの継続デリバリのお話（https://github.com/rubima/rubima/issues/20）
+  - hsbtさんの継続デリバリのお話（https://github.com/rubima/rubima/issues/20 ）
     - 郡司さんがフォロー
-  - 「式と文、…」（https://github.com/rubima/rubima/issues/66）
+  - 「式と文、…」（https://github.com/rubima/rubima/issues/66 ）
     - 落とします
-  - WindowsでRubyを野良ビルド（https://github.com/rubima/rubima/issues/52）
+  - WindowsでRubyを野良ビルド（https://github.com/rubima/rubima/issues/52 ）
     - 落とします
-  - factory_girlの話 (https://github.com/rubima/rubima/pull/310）
+  - factory_girlの話 (https://github.com/rubima/rubima/pull/310 ）
     - みよひでがフォロー
 
 ## プレゼントの件
