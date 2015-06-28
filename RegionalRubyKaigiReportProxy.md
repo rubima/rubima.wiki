@@ -20,3 +20,4 @@
 * 担当が見つからないケースが多いので、コンタクトした手前もありそのまま担当して校正などもする
   * けっこう記事の本数が重なってきついことが多い (一方、るびま的には助かってる) ので、なんとかしたい
 * 地域 Ruby 会議側へお願いしている手順や内容などは、[日本 Ruby の会の wiki](/ruby-no-kai/official/wiki/Regionalrubykaigi) やそこから参照されている[るびまレポートの書き方](/ruby-no-kai/official/wiki/RegionalrubykaigiRubimaReport)を参照してください。
+* るびま記事がリリースされたら、[Regional.rubykaigi.orgのevents.yml](https://github.com/ruby-no-kai/regional.rubykaigi.org/blob/gh-pages/_data/events.yml)に`report_url`を追加するPull Requestを出します（担当編集者？）
