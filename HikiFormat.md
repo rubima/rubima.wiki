@@ -77,7 +77,7 @@
 記事内のセクションへのリンクを張る方法は提供されてませんが、回避策としては、生成された HTML のソースから該当するアンカータグ (例：&lt;a name="l99"&gt;) を探し、「[ [セクションタイトル|http://jp.rubyist.net/magazine/?ページ名#l99] ]」とすれば可能です。
 
 ### 箇条書き
-「*」や「#」で始まる行は、それぞれ &lt;ul&gt;&lt;li&gt;と&lt;ol&gt;&lt;li&gt;になります。また「*」や「#」を重ねると、入れ子にできます。
+「&lowast;」や「#」で始まる行は、それぞれ &lt;ul&gt;&lt;li&gt;と&lt;ol&gt;&lt;li&gt;になります。また「&lowast;」や「#」を重ねると、入れ子にできます。
 
     // Before (Text)                // After (HTML)
     * Unordered list                <ul>
