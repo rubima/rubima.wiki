@@ -15,6 +15,7 @@ Welcome to the rubima wiki!
 * [[るびま編集用アカウントの作成|HowToCreateRubyistMagazineWikiAccount]]
 * [[メールテンプレート|MailTemplate]]
 * [[未公開ページを作る方法|HowToMakeWikiPagePrivate]]
+* [[アクセスランキングページを作る方法|create_access_ranking_page]]
 * [[リリース手順|ReleaseProtocol]]
 
 ## システム管理者向け
