@@ -5,8 +5,26 @@
 
 ## 準備
 
-- Rubyのインストール
-- MySQLのインストール
+### Rubyのインストール
+
+```
+$ git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
+$ echo 'eval "$(rbenv init -)"' >> ~/.zshrc
+$ sudo yum install -y gcc bzip2 openssl-devel libyaml-devel libffi-devel readline-devel zlib-devel gdbm-devel ncurses-devel
+$ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+$ rbenv install 2.3.4
+$ rbenv global 2.3.4
+$ gem install bundler --no-doc
+```
+
+### MySQLのインストール
+
+```
+$ wget http://dev.mysql.com/get/mysql-community-release-el6-5.noarch.rpm
+$ sudo rpm -Uvh mysql-community-release-el6-5.noarch.rpm
+$ sudo yum --enablerepo=mysql56-community install mysql-community-server mysql-devel
+```
 
 ## Rubyのバージョン変更
 
