@@ -14,7 +14,7 @@ Ruby 2.4.xで動かしたいところだが、今のところエラーが出て�
 2.3.x系で動かす。
 
 ```
-$ rbenv local 2.3.3
+$ rbenv local 2.3.4
 ```
 
 ### 2.4.xでのエラーの内容について
@@ -37,6 +37,7 @@ $ cd ..
 $ mkdir theme
 $ cd theme
 $ git clone https://github.com/rubima/hiki-theme.git rubima
+$ cd ..
 $ cp hikiconf.rb.sample hikiconf.rb
 $ bundle install --path bundle
 ```
