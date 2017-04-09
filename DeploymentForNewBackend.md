@@ -28,6 +28,15 @@ $ sudo service mysqld start
 $ /usr/bin/mysql_secure_installation
 ```
 
+### MySQLのデータベース作成
+
+```
+$ mysql -u root -p
+mysql> create database rubima character set utf8 collate utf8_bin;
+mysql> CREATE USER 'rubima'@'localhost' IDENTIFIED BY 'パスワード';
+mysql> GRANT ALL PRIVILEGES ON rubima.* TO 'rubima'@'localhost';
+mysql> FLUSH PRIVILEGES;
+```
 ## Rubyのバージョン変更
 
 Ruby 2.4.xで動かしたいところだが、今のところエラーが出て上手く動かないので、
