@@ -24,6 +24,8 @@ $ gem install bundler --no-doc
 $ wget http://dev.mysql.com/get/mysql-community-release-el6-5.noarch.rpm
 $ sudo rpm -Uvh mysql-community-release-el6-5.noarch.rpm
 $ sudo yum --enablerepo=mysql56-community install mysql-community-server mysql-devel
+$ sudo service mysqld start
+$ /usr/bin/mysql_secure_installation
 ```
 
 ## Rubyのバージョン変更
@@ -96,6 +98,19 @@ $ diff hikiconf.rb.sample hikiconf.rb
 $
 ```
 
+## MySQLデータのインポート
+
+```
+$ mysql -u ユーザ名 -p DB名 < バックアップ.sql
+```
+
+## 過去データを元に戻す
+
+```
+$ tar xzf data.tar.gz
+$ cp -r attach ~/rubima_hiki/hiki/data/cache
+$ cp -r attach_rb attach ~/rubima_hiki/hiki/data/cache
+```
 ## 起動
 
 ```
