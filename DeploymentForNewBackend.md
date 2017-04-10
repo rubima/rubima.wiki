@@ -119,6 +119,7 @@ $ mysql -u ユーザ名 -p DB名 < バックアップ.sql
 $ tar xzf data.tar.gz
 $ cp -r attach ~/rubima_hiki/hiki/data/cache
 $ cp -r attach_rb attach ~/rubima_hiki/hiki/data/cache
+$ cp hiki.conf ~/rubima_hiki/hiki/data/
 ```
 ## 起動
 
@@ -131,7 +132,7 @@ $ bundle exec rackup hiki.ru
 
 ## プラグインの選択
 
-以下のプラグインを選択する。
+以下のプラグインを選択する（`hiki.conf`のコピーで必要ないかも）。
 
 - amazon.rb
 - analytics.rb
