@@ -117,8 +117,11 @@ $ mysql -u ユーザ名 -p DB名 < バックアップ.sql
 
 ```
 $ tar xzf data.tar.gz
+$ cd data/cache
+$ mkdir ~/rubima_hiki/hiki/data/cache
 $ cp -r attach ~/rubima_hiki/hiki/data/cache
 $ cp -r attach_rb attach ~/rubima_hiki/hiki/data/cache
+$ cd ..
 $ cp hiki.conf ~/rubima_hiki/hiki/data/
 ```
 ## 起動
