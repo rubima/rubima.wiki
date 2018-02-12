@@ -31,3 +31,4 @@
 
 * 問い合わせは https://github.com/rubima/rubima-support に寄せればいいのでは
 * 昔はdiffのMLがあったが、今は止まっている→githubにすればいいのでは
+* Twitterで書いたら問い合わせが2件来た
