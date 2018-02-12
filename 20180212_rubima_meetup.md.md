@@ -27,3 +27,7 @@
 * るびまのターゲットは？→RubyKaigiとかに来る層とも違う
 * いったん止める？→HotLinksと地域Ruby会議の記事をどうにかする必要がある
 
+## 今後について
+
+* 問い合わせは https://github.com/rubima/rubima-support に寄せればいいのでは
+* 昔はdiffのMLがあったが、今は止まっている→githubにすればいいのでは
