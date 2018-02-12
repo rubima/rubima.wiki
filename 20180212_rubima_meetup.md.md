@@ -1,5 +1,12 @@
 # るびま編集者会議　2018/02/12
 
+## TODO
+
+* [ ] 新リポジトリをrubimaの方に出す
+* [ ] Vol.57のMarkdown化
+* [ ] 切り替えの日にちを決めて、magazine.rubyist.netをHerokuの方に向けてもらう
+    * 古いサーバも残す？
+
 ## 課題
 
 * ひとりでいろいろやるのが大変
@@ -32,3 +39,4 @@
 * 問い合わせは https://github.com/rubima/rubima-support に寄せればいいのでは
 * 昔はdiffのMLがあったが、今は止まっている→githubにすればいいのでは
 * Twitterで書いたら問い合わせが2件来た
+
