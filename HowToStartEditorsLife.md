@@ -6,13 +6,13 @@
 ## コミュニケーション手段を知ろう
 
 * リアルタイムコミュニケーションは Idobata でやっています。参加希望の方は、るびま編集者にご連絡ください。
-* タスク管理は [Github issues] (https://github.com/rubima/rubima/issues) で行なっています。気軽に Issue を作って下さい。
+* タスク管理は [Github issues](https://github.com/rubima/rubima/issues) で行なっています。気軽に Issue を作って下さい。
 
 * [[HowToEditRubyistMagazine]] を読んで、Hiki のアカウントを作り、編集できるようにしましょう。
 
 ## 自己紹介をしよう
 
-* [自己紹介Issue] (https://github.com/rubima/rubima/issues/345) に適当に自己紹介をして下さい。
+* [自己紹介Issue](https://github.com/rubima/rubima/issues/345) に適当に自己紹介をして下さい。
 
 ## 編集の流れを知ろう
 
@@ -28,7 +28,7 @@
 
 記事の担当者は、著者さんとのやりとりや、編集、リリース後に著者さんへのお礼などを行います。
 
-記事を担当するには、 [Github issues] (https://github.com/rubima/rubima/issues) にて宣言するだけです。お気軽にどうぞ。
+記事を担当するには、 [Github issues](https://github.com/rubima/rubima/issues) にて宣言するだけです。お気軽にどうぞ。
 
 # 勧誘しよう
 
