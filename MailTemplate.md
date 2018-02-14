@@ -52,8 +52,10 @@
     
     　を入力して参照してください。
     
-    IRC （推奨）：
-    　るびまの議論は #rubima @ IRCNet でも行われています。
+    idobata （推奨）：
+    　るびまの議論は idobata でも行われています。次の招待リンクから参加してください。
+
+      https://idobata.io/organizations/rubima/xxxxx
     
     その他、詳細情報についてはHome ( https://github.com/rubima/rubima/wiki )を参照下さい。
     それではよろしくお願いします。
