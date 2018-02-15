@@ -2,8 +2,10 @@
 
 ## TODO
 
-* [ ] 新リポジトリをrubimaの方に出す
+* [x] 新リポジトリをrubimaの方に出す
+    * https://github.com/rubima/magazine.rubyist.net
 * [ ] Vol.57のMarkdown化
+    * https://github.com/rubima/magazine.rubyist.net/issues/19
 * [ ] 切り替えの日にちを決めて、magazine.rubyist.netをHerokuの方に向けてもらう
     * 古いサーバも残す？
 
