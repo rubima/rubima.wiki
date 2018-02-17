@@ -29,5 +29,6 @@ Welcome to the rubima wiki!
 
 ## 編集会議の議事メモ
 
+* [[2018年2月12日るびま編集会議|20180212_rubima_meetup.md]]
 * [[2017年8月11日るびま会議|20170811_rubima_meetup.md]]
 * [[50号リリース後編集会議|EditorialMeeting50]]
