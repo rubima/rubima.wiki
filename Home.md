@@ -11,6 +11,10 @@ Welcome to the rubima wiki!
 * るびまの記事に間違い/Typoを見つけたのですが
   * ありがとうございます。[Issues](https://github.com/rubima/rubima/issues)からご連絡ください。(あるいは、jekyllのファイルがある[rubima/magazine.rubyist.net](https://github.com/rubima/magazine.rubyist.net)に直接Pull Requestを送っていただいても構いません)
 
+## 執筆者向け
+
+* [[記事の書き方|HowToWriteAnArticle]]
+
 ## 編集者向け
 
 * [[まずは何をすると良いですか？|HowToStartEditorsLife]]
