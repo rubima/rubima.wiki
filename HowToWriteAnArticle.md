@@ -1,0 +1,1 @@
+https://github.com/rubima/magazine.rubyist.net/wiki/HowToNewRelease
