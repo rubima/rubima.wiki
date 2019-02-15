@@ -2,6 +2,15 @@ Welcome to the rubima wiki!
 
 不足している情報があればIssuesかTwitter等で質問してください。
 
+## 窓口
+
+* 次号の発行予定日はいつですか？
+  * るびまでは各号ごとに「るびま 00xx 号リリーススケジュール」のようなissue([例](https://github.com/rubima/rubima/issues/473))を立てていますので、[Issues](https://github.com/rubima/rubima/issues)一覧をチェックしてみてください。そのようなissueがない場合は、次号の発行日はまだ決まっていません。
+* るびまに記事を寄稿したいのですが
+  * ありがとうございます。[Issues](https://github.com/rubima/rubima/issues)に「○○の記事」等のタイトルでご連絡ください。
+* るびまの記事に間違い/Typoを見つけたのですが
+  * ありがとうございます。[Issues](https://github.com/rubima/rubima/issues)からご連絡ください。(あるいは、jekyllのファイルがある[rubima/magazine.rubyist.net](https://github.com/rubima/magazine.rubyist.net)に直接Pull Requestを送っていただいても構いません)
+
 ## 編集者向け
 
 * [[まずは何をすると良いですか？|HowToStartEditorsLife]]
