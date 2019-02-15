@@ -1,4 +1,11 @@
+# アクセスランキングとは
+
+以下のような記事です。
+
+- [0057 号 アクセスランキング](https://magazine.rubyist.net/articles/0057/0057-RubyistMagazineRanking.html)
+
 # るびまアクセスランキングページの作成方法
+
 1. るびまのGoogle Analyticsにアクセスできるようにしてもらう
 
   るびまのGoogle Anaylyticsにアクセスできない場合は、新しくIssueを立てるか、 [Issue #152](https://github.com/rubima/rubima/issues/152) をreopenして、アクセスできるようにしてもらう。
