@@ -9,7 +9,7 @@
 - ファイル名は、`articles/0060/_posts/2019-08-18-0060-RailsGirlsTokyo12thReport.md` のようにします。
 - 画像は、`images/0060-RailsGirlsTokyo12thReport/opening.JPG` のようにimages以下に記事ごとのディレクトリを作ってその下に置きます。
 
-.mdについて
+## .mdについて
 
 - 冒頭は以下のようにしてください。
   ```
